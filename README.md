@@ -24,10 +24,10 @@ Every project has its own package manager. Every time you switch projects, you a
 
 ```bash
 # Linux/macOS
-curl -fsSL install.cat/verseles/run | bash
+curl -fsSL raw.githubusercontent.com/verseles/run/HEAD/install.sh | bash
 
 # Windows (PowerShell)
-irm install.cat/verseles/run | iex
+irm raw.githubusercontent.com/verseles/run/HEAD/install.ps1 | iex
 
 # Or via Cargo
 cargo install run-cli
